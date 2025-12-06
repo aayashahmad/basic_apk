@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "basic-app1",
+    "slug": "basic-app1",
+    "version": "1.0.0",
+    "sdkVersion": "49.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "android": {
+      "package": "com.bhatashu.basicapp1"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9d7cfc18-6f6b-4e9c-b62d-d73c42e97252"
+      }
+    }
+  }
+}
